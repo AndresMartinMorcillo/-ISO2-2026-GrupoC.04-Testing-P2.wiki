@@ -82,4 +82,3 @@ Si los datos son incorrectos, se lanza una excepción `IllegalArgumentException`
 
 Queda pendiente confirmar y justificar el orden de prioridad entre becas.
 
-Queda pendiente confirmar y justificar el orden de prioridad entre becas.
