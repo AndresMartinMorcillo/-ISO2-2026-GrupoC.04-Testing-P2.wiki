@@ -29,6 +29,8 @@ Cada método de test agrupa varios casos de prueba diseñados en el Paso 2:
 | Estudiante | 100 % (18/18) | 100 % (18/18) | 100 % |
 | Problema2 | 88 % (7/8) | – | 92 % |
 | **Total** | **98 % (42/43)** | **100 % (42/42)** | **98 %** |
+<img width="1917" height="252" alt="image" src="https://github.com/user-attachments/assets/2cba397c-970c-4138-874f-d64ca79ae434" />
+
 
 Se supera el mínimo del 80 % de cobertura de líneas exigido (regla `jacoco:check` del `pom.xml`). La lógica de negocio (`CalculadoraBecas`) y las validaciones (`Estudiante`) tienen cobertura completa. La única línea sin cubrir es el constructor por defecto de `Problema2`, que Java genera automáticamente y que no se usa porque todos sus métodos son estáticos.
 
