@@ -70,6 +70,7 @@ Si los datos son incorrectos, se lanza una excepción `IllegalArgumentException`
 
 ## 9. Documentación
 
+- Enunciado: [Enunciado-T2-2026-27.pdf](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P2/blob/main/docs/Enunciado-T2-2026-27.pdf)
 - Memoria del ejercicio teórico: [ISO2-2026-GrupoC.04-Testing-P2.pdf](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P2/blob/main/docs/ISO2-2026-GrupoC.04-Testing-P2.pdf)
 - [Informe de testing](Informe-de-testing)
 
@@ -77,6 +78,8 @@ Si los datos son incorrectos, se lanza una excepción `IllegalArgumentException`
 
 - Paso 1: implementación terminada; compila y se ejecuta con Maven.
 - Paso 2: casos de prueba diseñados y documentados en la memoria.
-- Paso 3: 222 casos de prueba implementados en JUnit; todos pasan y la cobertura de líneas es del 86 %.
+- Paso 3: 223 casos de prueba implementados en JUnit; todos pasan y la cobertura de líneas es del 98 %.
+
+Queda pendiente confirmar y justificar el orden de prioridad entre becas.
 
 Queda pendiente confirmar y justificar el orden de prioridad entre becas.
