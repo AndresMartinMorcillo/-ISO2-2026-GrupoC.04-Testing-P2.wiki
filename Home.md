@@ -64,9 +64,9 @@ Si los datos son incorrectos, se lanza una excepción `IllegalArgumentException`
 
 | Paso | Tarea | Pareja | Integrantes | Rama |
 |---|---|---|---|---|
-| Paso 1 | Implementación del programa | Pareja 2 | Helena Simarro, Tomás <apellido> | `develop` |
-| Paso 2 | Diseño de los casos de prueba (ejercicio teórico) | Pareja 3 | Óscar Javier <apellido>, Gonzalo Galdeano, Sergio Cid | `docs` |
-| Paso 3 | Implementación de las pruebas JUnit | Pareja 1 | Carlos Albacete, Andrés Martín | `hotfix` |
+| Paso 1 | Implementación del programa | Pareja 2 | Helena Simarro Rodríguez, Tomás Alberto Castro | `develop` |
+| Paso 2 | Diseño de los casos de prueba (ejercicio teórico) | Pareja 3 | Óscar Javier Castillo García, Gonzalo Galdeano García, Sergio Moreno-Cid Yugo | `docs` |
+| Paso 3 | Implementación de las pruebas JUnit | Pareja 1 | Carlos Albacete Díaz-Gil, Andrés Martín Morcillo | `hotfix` |
 
 ## 9. Documentación
 
