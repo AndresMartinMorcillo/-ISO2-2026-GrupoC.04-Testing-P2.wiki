@@ -78,7 +78,5 @@ Si los datos son incorrectos, se lanza una excepción `IllegalArgumentException`
 
 - Paso 1: implementación terminada; compila y se ejecuta con Maven.
 - Paso 2: casos de prueba diseñados y documentados en la memoria.
-- Paso 3: 223 casos de prueba implementados en JUnit; todos pasan y la cobertura de líneas es del 98 %.
-
-Queda pendiente confirmar y justificar el orden de prioridad entre becas.
+- Paso 3: 223 casos de prueba implementados en JUnit 5; todos pasan y la cobertura de líneas es del 98 %.
 
